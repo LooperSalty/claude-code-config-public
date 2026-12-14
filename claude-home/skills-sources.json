@@ -1,0 +1,114 @@
+{
+  "remotion-dev/skills": [
+    "remotion-best-practices",
+    "remotion-captions",
+    "remotion-create",
+    "remotion-docs",
+    "remotion-interactivity",
+    "remotion-maps",
+    "remotion-markup",
+    "remotion-multimedia",
+    "remotion-render",
+    "remotion-saas",
+    "remotion-studio",
+    "remotion-upgrade"
+  ],
+  "greensock/gsap-skills": [
+    "gsap-core",
+    "gsap-frameworks",
+    "gsap-performance",
+    "gsap-plugins",
+    "gsap-react",
+    "gsap-scrolltrigger",
+    "gsap-timeline",
+    "gsap-utils"
+  ],
+  "cloudai-x/threejs-skills": [
+    "threejs-animation",
+    "threejs-asset-pipeline",
+    "threejs-fundamentals",
+    "threejs-geometry",
+    "threejs-interaction",
+    "threejs-lighting",
+    "threejs-loaders",
+    "threejs-materials",
+    "threejs-performance",
+    "threejs-postprocessing",
+    "threejs-react-three-fiber",
+    "threejs-shaders",
+    "threejs-textures"
+  ],
+  "vercel-labs/agent-skills": [
+    "web-design-guidelines"
+  ],
+  "emilkowalski/skills": [
+    "review-animations",
+    "improve-animations",
+    "animation-performance",
+    "animation-vocabulary"
+  ],
+  "theclaymethod/unslop": [
+    "unslop"
+  ],
+  "miqdadbadjuber/anti-slop": [
+    "antislop-ui",
+    "antislop-copywriting"
+  ],
+  "leonxlnx/taste-skill": [
+    "design-taste-frontend"
+  ],
+  "anthropics/skills": [
+    "algorithmic-art",
+    "brand-guidelines",
+    "canvas-design",
+    "claude-api",
+    "doc-coauthoring",
+    "docx",
+    "internal-comms",
+    "mcp-builder",
+    "pdf",
+    "pptx",
+    "skill-creator",
+    "slack-gif-creator",
+    "theme-factory",
+    "web-artifacts-builder",
+    "webapp-testing",
+    "xlsx"
+  ],
+  "ComposioHQ/awesome-claude-skills": [
+    "artifacts-builder",
+    "changelog-generator",
+    "competitive-ads-extractor",
+    "connect",
+    "connect-apps",
+    "content-research-writer",
+    "developer-growth-analysis",
+    "domain-name-brainstormer",
+    "file-organizer",
+    "image-enhancer",
+    "invoice-organizer",
+    "langsmith-fetch",
+    "lead-research-assistant",
+    "meeting-insights-analyzer",
+    "raffle-winner-picker",
+    "skill-share",
+    "tailored-resume-generator",
+    "template-skill",
+    "twitter-algorithm-optimizer",
+    "video-downloader"
+  ],
+  "sickn33/antigravity-awesome-skills": [
+    "azure-microsoft-playwright-testing-ts",
+    "debugging-toolkit-smart-debug",
+    "playwright-skill",
+    "remotion",
+    "vibe-code-auditor",
+    "vibers-code-review"
+  ],
+  "vercel-labs/skills": [
+    "find-skills"
+  ],
+  "mnfst/awesome-free-llm-apis": [
+    "free-llm-apis"
+  ]
+}

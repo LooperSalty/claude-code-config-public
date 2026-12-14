@@ -1,0 +1,15 @@
+[package]
+name = "mcp-lazy"
+version = "0.1.0"
+edition = "2021"
+description = "Proxy stdio paresseux pour serveurs MCP : ne lance le vrai serveur qu'au premier appel d'outil"
+
+[dependencies]
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

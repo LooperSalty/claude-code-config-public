@@ -1,0 +1,29 @@
+{
+  "name": "looper-mods",
+  "owner": {
+    "name": "LooperSalty"
+  },
+  "description": "Plugins Claude Code : coordination des agents, délégation économe, commandes PyTorch, Three.js et Jupyter.",
+  "plugins": [
+    {
+      "name": "agent-link",
+      "source": "./claude-mods/agent-link"
+    },
+    {
+      "name": "eco-router",
+      "source": "./claude-mods/eco-router"
+    },
+    {
+      "name": "pytorch-helper",
+      "source": "./claude-mods/pytorch-helper"
+    },
+    {
+      "name": "threejs-snippets",
+      "source": "./claude-mods/threejs-snippets"
+    },
+    {
+      "name": "jupyter-tools",
+      "source": "./claude-mods/jupyter-tools"
+    }
+  ]
+}

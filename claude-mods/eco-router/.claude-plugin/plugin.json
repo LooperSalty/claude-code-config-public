@@ -1,0 +1,7 @@
+{
+  "name": "eco-router",
+  "version": "0.1.0",
+  "description": "Délègue automatiquement les sous-tâches aux modèles inférieurs (Haiku, Sonnet) pour économiser des tokens, avec suivi des économies.",
+  "author": { "name": "LooperSalty" },
+  "types": "./types/index.d.ts"
+}

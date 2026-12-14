@@ -1,0 +1,17 @@
+{
+  "name": "claude-relay",
+  "version": "1.0.0",
+  "description": "Proxy local : Claude Code -> Anthropic, bascule sur des LLM gratuits quand la limite d'usage est atteinte, retour automatique au reset.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "claude-relay": "bin/relay.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "_comment": "Serveurs MCP installés par configurer.mjs. _clients : « code » pour le terminal et VS Code, « desktop » pour Claude Desktop. Les clés viennent de .env.",
+  "global": {
+    "context7": {
+      "_desc": "Documentation a jour pour n'importe quelle lib/framework (via plugin context7@claude-plugins-official)",
+      "_clients": [
+        "desktop"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "env": {}
+    },
+    "playwright": {
+      "_desc": "Automatisation navigateur Chrome (tests E2E, scraping, screenshots)",
+      "_clients": [
+        "code",
+        "desktop"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--browser",
+        "chrome"
+      ],
+      "env": {}
+    },
+    "figma": {
+      "_desc": "Acces designs/composants Figma -> code (via plugin figma@claude-plugins-official)",
+      "_clients": [
+        "desktop"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "figma-developer-mcp",
+        "--stdio"
+      ],
+      "env": {
+        "FIGMA_ACCESS_TOKEN": "${FIGMA_ACCESS_TOKEN}"
+      }
+    },
+    "fal-ai": {
+      "_desc": "Generation media IA (image/video/audio) via fal.ai - skill fal-ai-media",
+      "_clients": [
+        "code"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "fal-ai-mcp-server"
+      ],
+      "env": {
+        "FAL_KEY": "${FAL_KEY}"
+      }
+    },
+    "robloxstudio": {
+      "_desc": "MCP communautaire Roblox Studio (boshyxd/robloxstudio-mcp). Plugin MCPPlugin.rbxmx requis dans Studio.",
+      "_clients": [
+        "code"
+      ],
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "robloxstudio-mcp@2.7.0-next.6"
+      ],
+      "env": {
+        "ROBLOX_OPEN_CLOUD_API_KEY": "${ROBLOX_OPEN_CLOUD_API_KEY}"
+      }
+    }
+  }
+}

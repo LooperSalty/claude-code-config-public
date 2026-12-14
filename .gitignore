@@ -1,0 +1,21 @@
+# Secrets - JAMAIS committer
+.env
+.env.local
+*.secret
+*.key
+**/secrets.json
+
+# Settings locaux machine-specifiques
+settings.local.json
+claude-home/settings.local.json
+
+# Divers
+.DS_Store
+node_modules/
+__pycache__/
+*.log
+.ruff_cache/
+
+# Types et caches que le moteur Claude Code écrit à côté d'un mod chargé
+.claude-plugin/types/
+.mcpb-cache/
